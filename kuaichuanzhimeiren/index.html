@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快穿之美人收集系统_美人收集系统剧情_美人系统角色攻略</title>
+<meta name="description" content="快穿之美人收集系统官方专题站，汇聚美人收集系统剧情解析、角色攻略、章节更新与读者互动，带你全面了解快穿之美人收集系统的世界观与玩法。">
+<meta name="keywords" content="快穿之美人收集系统,美人收集系统,快穿美人系统,美人系统角色攻略">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meiren-system.example/">
+<meta property="og:title" content="快穿之美人收集系统 - 美人系统剧情与角色攻略">
+<meta property="og:description" content="快穿之美人收集系统专题站：剧情脉络、角色图鉴、章节速览与读者讨论区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "快穿之美人收集系统",
+  "alternateName": "美人收集系统",
+  "url": "https://www.meiren-system.example/",
+  "description": "快穿之美人收集系统官方专题站，提供美人收集系统的剧情解析、角色攻略与章节速览。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "快穿之美人收集系统",
+    "url": "https://www.meiren-system.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "快穿之美人收集系统是什么类型的作品？",
+      "acceptedAnswer": {"@type": "Answer", "text": "它是一部以快穿任务为主线、围绕美人收集系统展开的轻幻想叙事作品，主角穿梭不同世界完成任务并解锁角色。"}
+    },
+    {
+      "@type": "Question",
+      "name": "美人收集系统里的角色好感度怎么提升？",
+      "acceptedAnswer": {"@type": "Answer", "text": "通过完成对应世界的主线事件、触发隐藏支线并正确选择对话分支，可稳定提升角色好感度与收集进度。"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#7b3fa0;
+  --brand-2:#c04a8a;
+  --brand-soft:#f4ecfa;
+  --ink:#231a2e;
+  --ink-2:#4a4257;
+  --line:#e3dcec;
+  --bg:#fbf9fd;
+  --card:#ffffff;
+  --gold:#d69b2d;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(80,40,120,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.3px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.05rem;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav{margin-left:auto;display:flex;gap:.15rem;align-items:center;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(192,74,138,.20),transparent 60%),
+    radial-gradient(760px 420px at 92% 6%,rgba(123,63,160,.22),transparent 62%),
+    linear-gradient(180deg,#f7f1fb,#fbf9fd);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:3.4rem 0 3rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand-2);background:#fff;border:1px solid var(--line);
+  padding:.28rem .75rem;border-radius:999px;box-shadow:var(--shadow);
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;margin:.9rem 0 .6rem;
+  letter-spacing:.5px;
+}
+h1 .grad{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:56ch;}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(123,63,160,.28);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;box-shadow:0 12px 26px rgba(123,63,160,.34);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--brand-soft);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .5rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.tag-line{font-size:.78rem;font-weight:700;letter-spacing:1.6px;color:var(--brand-2);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(80,40,120,.16);border-color:#d3c3e4;}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;line-height:1.45;}
+.card p{font-size:.93rem;color:var(--ink-2);margin:0 0 .8rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);border:1px solid var(--line);
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;}
+.search-wrap{margin-left:auto;position:relative;}
+.search-wrap input{
+  width:min(260px,60vw);padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.8rem 0;}
+
+/* role cards */
+.role-card{padding:0;overflow:hidden;}
+.role-card img{width:100%;aspect-ratio:3/4;object-fit:cover;}
+.role-body{padding:1.05rem 1.15rem 1.2rem;}
+.role-body h3{margin:.35rem 0 .45rem;font-size:1.02rem;}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.75rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.34rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .72rem;border-radius:999px;font-size:.83rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+.like-count{font-variant-numeric:tabular-nums;}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:1.5fr .9fr;gap:1.6rem;align-items:start;}
+.prose h3{font-size:1.06rem;margin:1.6rem 0 .5rem;}
+.prose h3:first-child{margin-top:0;}
+.prose p{font-size:.96rem;color:var(--ink-2);margin:0 0 .9rem;}
+.prose blockquote{
+  margin:1.1rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--brand-2);
+  background:var(--brand-soft);border-radius:0 12px 12px 0;color:var(--ink);font-size:.94rem;
+}
+.aside-card{position:sticky;top:86px;}
+.aside-card ul{margin:.6rem 0 0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-2);}
+.aside-card li{margin-bottom:.45rem;}
+
+/* timeline / episodes */
+.ep-list{display:grid;gap:.75rem;}
+.ep{
+  display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1.1rem;transition:transform .18s,border-color .18s;
+}
+.ep:hover{transform:translateX(4px);border-color:#d3c3e4;}
+.ep .idx{
+  flex:0 0 auto;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.9rem;
+}
+.ep h3{margin:0 0 .15rem;font-size:.98rem;}
+.ep p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:340px;padding-top:.1rem;}
+.faq-item.open .faq-q{color:var(--brand);}
+.faq-icon{transition:transform .25s;font-size:1.1rem;color:var(--brand-2);}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+
+/* comments */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;margin-bottom:.8rem;
+}
+.comment .meta{display:flex;justify-content:space-between;gap:1rem;font-size:.82rem;color:var(--ink-2);margin-bottom:.35rem;}
+.comment .who{font-weight:700;color:var(--brand);}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(180deg,#f5eefb,#efe7f8);
+  border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{font-size:.98rem;margin:0 0 .7rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.footer-grid li{margin-bottom:.4rem;color:var(--ink-2);}
+.footer-bottom{
+  border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.85rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:.95;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.2rem;}
+  .article-grid{grid-template-columns:1fr;}
+  .aside-card{position:static;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.2rem;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;padding-bottom:.5rem;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;background:#fff;border:1px solid var(--line);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.3rem 0;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <div class="logo"><span class="mark" aria-hidden="true">美</span>快穿之美人收集系统</div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ 导航</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#intro">系统解析</a>
+      <a href="#roles">美人图鉴</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#guide">收集攻略</a>
+      <a href="#faq">常见问答</a>
+      <a href="#community">读者讨论</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">快穿 · 美人 · 收集系统</span>
+        <h1><span class="grad">快穿之美人收集系统</span><br>穿梭万界，收集风华</h1>
+        <p class="lead">
+          《快穿之美人收集系统》以一条贯穿多个世界的收集主线，讲述主角带着美人收集系统穿行于不同时空，
+          在完成事件的途中逐一解锁风姿各异的角色。本专题站整理美人收集系统的世界观、角色图鉴、章节脉络与实用攻略，
+          帮助你更清晰地把握快穿之美人收集系统的整体节奏与收集逻辑。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#roles">查看美人图鉴</a>
+          <a class="btn btn-ghost" href="#guide">阅读收集攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18</b><span>已解锁美人角色</span></div>
+          <div class="stat"><b>6</b><span>穿行世界线</span></div>
+          <div class="stat"><b>120+</b><span>支线收集事件</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=70"
+             alt="快穿之美人收集系统主视觉：夜色楼阁中缓缓展开的收集卷轴" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- 系统解析 -->
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">SYSTEM OVERVIEW</span>
+        <h2>美人收集系统到底是什么</h2>
+        <p>
+          美人收集系统并非简单的图鉴工具，它在快穿之美人收集系统中承担着世界入口、能量核心与角色档案三重职能。
+          理解系统规则，才能让每一次穿行都有所收获。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>世界入口与穿行规则</h3>
+          <p>
+            每次穿行都需要消耗系统能量，能量来自已完成事件与已收集角色的羁绊值。快穿之美人收集系统把穿行节奏
+            设计成「进入—共情—抉择—结算」四段式，因此同一世界往往存在多条可行路线。
+          </p>
+          <span class="chip">穿行机制</span>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>角色档案与收集度</h3>
+          <p>
+            美人收集系统为每个角色生成独立档案，记录来历、性格偏好与关键情节。收集度越高，角色在后续世界中的
+            联动事件就越丰富，这也是快穿之美人收集系统最受关注的核心玩法之一。
+          </p>
+          <span class="chip">角色档案</span>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>羁绊值与联动效果</h3>
+          <p>
+            羁绊值决定角色能否在关键节点现身相助。当多位美人收集进度同时达标，系统会开放跨世界联动，让人物
+            之间的关系从单一任务延伸为长期陪伴。
+          </p>
+          <span class="chip">羁绊联动</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 美人图鉴 -->
+  <section id="roles" style="background:linear-gradient(180deg,#f7f1fb,#fbf9fd);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">CHARACTER ARCHIVE</span>
+        <h2>美人收集系统角色图鉴</h2>
+        <p>
+          以下图鉴按世界线分类，展示美人收集系统中已公开的代表角色。点击标签即可筛选，
+          搜索框支持按名字、世界线与性格关键词快速定位。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部角色</button>
+        <button class="filter-btn" type="button" data-filter="古风" aria-pressed="false">古风世界</button>
+        <button class="filter-btn" type="button" data-filter="都市" aria-pressed="false">都市世界</button>
+        <button class="filter-btn" type="button" data-filter="仙侠" aria-pressed="false">仙侠世界</button>
+        <div class="search-wrap">
+          <label for="role-search" class="visually-hidden" style="position:absolute;left:-9999px;">搜索美人角色</label>
+          <input id="role-search" type="search" placeholder="搜索角色名 / 世界线 / 性格">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="role-grid">
+        <article class="card role-card" data-tags="古风 温柔 琴师">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统古风世界角色：抚琴而立的清冷淡青衣女子" loading="lazy">
+          <div class="role-body">
+            <span class="chip">古风世界</span>
+            <h3>沈轻衣 · 长安琴师</h3>
+            <p>以琴声入梦的温柔角色，主线中负责引出宫廷支线。收集完整后可在仙侠世界触发「余音」联动。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="128">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card role-card" data-tags="都市 明媚 设计师">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统都市世界角色：站在落地窗前的明艳设计师" loading="lazy">
+          <div class="role-body">
+            <span class="chip">都市世界</span>
+            <h3>林知夏 · 珠宝设计师</h3>
+            <p>都市线中最具行动力的角色，擅长在高压情节里给出关键提醒。她的支线需要三次正确抉择才能完整解锁。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="96">♡ 喜欢 <span class="like-count">96</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card role-card" data-tags="仙侠 清冷 剑修">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统仙侠世界角色：立于山雾中的清冷剑修女子" loading="lazy">
+          <div class="role-body">
+            <span class="chip">仙侠世界</span>
+            <h3>云无月 · 霜华剑修</h3>
+            <p>美人收集系统中难度最高的角色之一，好感增长缓慢但联动收益极高，常作为终章评分的关键变量。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="214">♡ 喜欢 <span class="like-count">214</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card role-card" data-tags="古风 飒爽 将军">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统古风战场角色：披甲执剑的飒爽女将军" loading="lazy">
+          <div class="role-body">
+            <span class="chip">古风世界</span>
+            <h3>裴照 · 北境女将</h3>
+            <p>偏好直来直去的对话选项，对迂回客套极为敏感。与她同行可显著缩短战场类事件的结算时间。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="157">♡ 喜欢 <span class="like-count">157</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card role-card" data-tags="都市 沉稳 医生">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统都市世界角色：身着白大褂神情沉静的年轻医生" loading="lazy">
+          <div class="role-body">
+            <span class="chip">都市世界</span>
+            <h3>苏南 · 急诊医生</h3>
+            <p>收集难度适中，但在「信任」类判定中权重很高。她的档案常被读者称为美人收集系统的稳定器。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="89">♡ 喜欢 <span class="like-count">89</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card role-card" data-tags="仙侠 灵动 灵兽">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70"
+               alt="美人收集系统仙侠世界角色：在山林间回眸的灵动少女" loading="lazy">
+          <div class="role-body">
+            <span class="chip">仙侠世界</span>
+            <h3>阿苓 · 山中灵使</h3>
+            <p>以好奇和直觉驱动行动的角色，常常在看似无关的支线里给出线索。收集后开放隐藏地图入口。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="173">♡ 喜欢 <span class="like-count">173</span></button>
+              <button class="act favorite" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="role-empty" style="display:none;">没有找到匹配的美人角色，请尝试其他关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 章节速览 -->
+  <section id="chapters">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">CHAPTER TIMELINE</span>
+        <h2>美人收集系统章节脉络速览</h2>
+        <p>
+          按穿行顺序梳理快穿之美人收集系统的关键节点。每一卷对应一个世界，卷与卷之间通过羁绊值形成承接，
+          便于新读者快速建立整体印象。
+        </p>
+      </div>
+      <div class="ep-list">
+        <article class="ep">
+          <div class="idx">卷一</div>
+          <div>
+            <h3>初入长安：琴台旧梦</h3>
+            <p>系统首次激活，主角在琴声中与沈轻衣相遇，学习收集系统的基础判定与档案记录方式。</p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="idx">卷二</div>
+          <div>
+            <h3>北境风雪：将军行</h3>
+            <p>战场支线集中展开，裴照的直率性格推动主角重新理解「共情」与「任务」之间的边界。</p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="idx">卷三</div>
+          <div>
+            <h3>霓虹之下：设计之约</h3>
+            <p>都市线的节奏明显加快，林知夏带来高密度的对话抉择，也首次出现跨世界羁绊提示。</p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="idx">卷四</div>
+          <div>
+            <h3>长夜灯火：急诊室</h3>
+            <p>苏南的沉着让主线张力转向情绪层面，收集系统开始显示角色之间的隐藏关联图谱。</p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="idx">卷五</div>
+          <div>
+            <h3>霜华问道：剑修归途</h3>
+            <p>云无月的登场把收集难度拉到峰值，终章评分与她的好感度直接相关。</p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="idx">卷六</div>
+          <div>
+            <h3>山海回响：灵使秘径</h3>
+            <p>阿苓引出的隐藏地图让此前所有收集结果同时生效，美人收集系统进入最终结算阶段。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略 -->
+  <section id="guide" style="background:linear-gradient(180deg,#f7f1fb,#fbf9fd);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="article-grid">
+        <article class="card prose">
+          <span class="tag-line">COLLECTION GUIDE</span>
+          <h2 style="font-size:1.5rem;margin:.3rem 0 .9rem;">美人收集系统收集攻略：从零到满收集的五个阶段</h2>
+          <p>
+            很多读者初次接触快穿之美人收集系统时，容易把注意力全部放在主线事件上，结果出现「通关很快、收集很低」的情况。
+            事实上，美人收集系统的评分结构由主线完成度、角色收集度与羁绊强度三部分共同构成，任何一项偏低都会影响终章评价。
+          </p>
+          <h3>第一阶段：建立档案习惯</h3>
+          <p>
+            进入一个世界后，先花少量时间浏览可见角色档案，记录人物的性格偏好与禁忌。美人收集系统的档案会随
+            互动实时更新，越早记录，后面在对话抉择中就越不容易踩到减分选项。
+          </p>
+          <h3>第二阶段：锁定两条主羁绊</h3>
+          <p>
+            每个世界建议优先发展两条主羁绊，而不是平均分散。原因在于快穿之美人收集系统的能量池有限，
+            集中资源能让角色更快越过联动门槛，形成正向循环。
+          </p>
+          <blockquote>
+            「收集不是把人物放进图鉴，而是让人物愿意在你需要的时候出现。」——美人收集系统档案页题记
+          </blockquote>
+          <h3>第三阶段：别忽略低权重支线</h3>
+          <p>
+            支线事件的单个收益往往不高，但它们会累积对角色性格的理解度。当理解度达到阈值，快穿之美人收集系统会
+            开放隐藏对话，这类对话通常是提高收集度的最短路径。
+          </p>
+          <h3>第四阶段：把握联动窗口</h3>
+          <p>
+            当两位角色的收集度同时超过六成，系统会短暂开放联动窗口。窗口期内完成一次共同事件，可以显著提升
+            羁绊强度，并让终章的场景更加饱满。
+          </p>
+          <h3>第五阶段：终章前的收尾</h3>
+          <p>
+            进入终章之前，先把抽离出来的支线补完，再补足尚未触发的好感事件。此阶段的美人收集系统会提示剩余可收集
+            条目，按提示逐项确认，往往能明显拉高整体评价。
+          </p>
+          <div class="actions" style="margin-top:1.2rem;">
+            <button class="act" type="button" id="copy-link">🔗 复制本页链接</button>
+            <button class="act" type="button" id="share-tip">📢 分享攻略</button>
+          </div>
+        </article>
+
+        <aside class="card aside-card">
+          <span class="tag-line">QUICK NOTES</span>
+          <h2 style="font-size:1.15rem;margin:.3rem 0 .4rem;">收集速记</h2>
+          <ul>
+            <li>古风世界：对话偏含蓄，直球反而扣分。</li>
+            <li>都市世界：节奏快，抉择窗口短。</li>
+            <li>仙侠世界：好感增长慢，但联动收益高。</li>
+            <li>理解度是隐藏评分，别只盯收集数字。</li>
+            <li>终章前记得补完所有已触发支线。</li>
+            <li>联动窗口通常只出现一次，务必把握。</li>
+          </ul>
+          <p style="font-size:.88rem;color:var(--ink-2);margin:.9rem 0 0;">
+            以上要点适用于快穿之美人收集系统大部分世界线，可结合具体角色档案灵活调整。
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于快穿之美人收集系统的常见问题</h2>
+        <p>整理读者提问频率最高的几类问题，点击标题即可展开查看完整回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>快穿之美人收集系统的核心玩法是什么？</span>
+          <span class="faq-icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>
+          核心是在多个世界中穿行，通过事件、抉择与支线提高角色收集度与羁绊值。美人收集系统会把每次选择的结果
+          记入档案，并在后续世界中产生联动效果，因此前后行为之间存在持续的因果联系。
+        </p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>为什么同一个角色在不同世界里的表现不一样？</span>
+          <span class="faq-icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>
+          因为美人收集系统会在角色进入新世界时重写部分行为偏好，以适配该世界的叙事节奏。性格底色保持不变，
+          但表达方式会随环境调整，这也是快穿设定最有趣的部分。
+        </p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>收集度达到多少才算完整？</span>
+          <span class="faq-icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>
+          一般以八成作为完整收集的分界。达到八成后，角色的联动事件基本全部开放，剩余的收集条目多为
+          彩蛋性质的补充内容，不影响主线体验。
+        </p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>新读者应该先看哪一卷？</span>
+          <span class="faq-icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>
+          建议从卷一「初入长安」开始，它完整介绍了美人收集系统的基础规则。如果想先感受都市线节奏，
+          也可以从卷三入手，再回头补读前两卷。
+        </p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者讨论 -->
+  <section id="community" style="background:linear-gradient(180deg,#f7f1fb,#fbf9fd);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">READERS' VOICE</span>
+        <h2>读者讨论：他们眼中的美人收集系统</h2>
+        <p>来自不同世界线的读者分享收集心得与角色印象，观点仅代表个人阅读体验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="comment">
+          <div class="meta"><span class="who">阿漫</span><span>古风世界线 · 3 天前</span></div>
+          <p>沈轻衣的支线真的很有味道，尤其是琴台那一段。美人收集系统把人物的克制写得很细，读起来非常舒服。</p>
+        </article>
+        <article class="comment">
+          <div class="meta"><span class="who">南风起</span><span>都市世界线 · 5 天前</span></div>
+          <p>林知夏的节奏最快，抉择窗口短到需要反复回看。快穿之美人收集系统在都市线里明显加快了叙事速度。</p>
+        </article>
+        <article class="comment">
+          <div class="meta"><span class="who">霁月</span><span>仙侠世界线 · 1 周前</span></div>
+          <p>云无月确实难，但联动收益高。按攻略先把理解度堆上去，后面会顺利很多，美人收集系统这点设计很友好。</p>
+        </article>
+        <article class="comment">
+          <div class="meta"><span class="who">小满</span><span>综合讨论 · 1 周前</span></div>
+          <p>最喜欢终章前的收尾阶段，所有收集结果一起生效的感觉很完整。快穿之美人收集系统的整体结构很稳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>快穿之美人收集系统</h3>
+        <p style="font-size:.9rem;color:var(--ink-2);margin:.4rem 0 0;max-width:42ch;">
+          专注美人收集系统的专题内容，提供角色图鉴、章节脉络与收集攻略，帮助读者系统性地了解快穿之美人收集系统。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">系统解析</a></li>
+          <li><a href="#roles">美人图鉴</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#guide">收集攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>美人收集系统</li>
+          <li>快穿美人系统</li>
+          <li>美人系统角色攻略</li>
+          <li>美人收集系统剧情</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 快穿之美人收集系统 专题站 · 内容仅供阅读与讨论参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#role-grid .role-card'));
+  var searchInput = document.getElementById('role-search');
+  var emptyTip = document.getElementById('role-empty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var visible = matchTag && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var countEl = btn.querySelector('.like-count');
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = active ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.favorite').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copy-link');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+          function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('share-tip');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('已生成分享提示，可将本页链接分享给同好');
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
